@@ -49,4 +49,4 @@ http://www.springframework.org/schema/mvc/spring-mvc-4.1.xsd">
 
 7. get the images using the following:
 
-<img src="${images}/Logo.JPG" width="70px">
+`<img src="${images}/Logo.JPG" width="70px">`
